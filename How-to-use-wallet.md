@@ -32,11 +32,16 @@ You want to buy 28500 tokens - and want to know how much it will cost in Ethereu
 Enter Token Amount 28500 in the field and click Token Amount.
 In the Ethereum Balance field, the settlement balance will be calculated for the purchase of 28500 tokens!
 Tokens can be bought right now!
-Purchase and sale of tokens in the «broker» mode
+
+# Purchase and sale of tokens in the «broker» mode
 Go to the My Exchange section. The SELECT SYMBOL list contains the names of the symbols of the tokens traded on exchange. 
 Selecting one of the symbols, the second list, SELECT TRADER is filled with traders who have the specified symbol on their contracts - at the same time, each trader record is provided with a BID price, ASK price, purchase and sale volumes. 
 After choosing a trader, you need to select the side - buy (BUY) or sell (SELL) - after selecting which all that is left for the transaction - press the DEAL (deal) button.
+
+# Automated trading
 Go to the section My Trading. Never before has the management of the trading orders of the exchange system been as convenient as at the same time simple! Consider the purpose of the interface elements in more detail. In the exchange of the new generation, a sample of which is presented to you at the moment, brokerage place management is carried out by creating a trade contract, or by reactivating a trade contract. Let's give some examples.
+
+# Trading contract's settings, step by step
 For example, you want to create a trade contract for trading BBB tokens at the address 0x123456123456123456123456, which we will buy at a price of 0.01 ETH per token and which we are going to sell at a price of 0.012 ETH, the operating modes will be - BUY / SELL
 In the section My Trading, find the field CONTRACT ADDRESS and insert the value 0x123456123456123456123456
 In the columns BUY / SELL, check the necessary modes of operation - buy (buy) or sell (sell), or both.
@@ -44,27 +49,34 @@ In the BID columns, put the purchase price (which is planned to buy tokens, it i
 In the ASK column, we set the sale price (which is planned to sell tokens).
 Now, to start a trade contract, you need to press SAVE and have at least 0.05 ETH on the balance sheet to register the operation in the blockchain.
 Voila, the trading robot (trading contract) works !!!!!!!!!!
+
+# Change settings of existing trading contract
 To change the parameters of an existing contract tied to the wallet, it is enough to select its symbol from the SELECT SYMBOL list of the My Trading section - after that the fields of the section will be filled with the current contract values with the symbol corresponding to the symbol selected in the SELECT SYMBOL list. 
 After the necessary changes, you need to press the SAVE button - and everything is saved !!!
 Token's trading, as well as any other trading, provides, first of all, accounting.
 In addition to accounting, the My Finances section contains the functions, necessary to perform post-sale actions when changing a symbol on a trade contract. 
 In other words, if a purchase contract was created to trade the BBB token, and subsequently it was decided to trade CCC tokens, the remaining BBB tokens should be sold - in order to save money on unrealized trade balances. 
 Similarly, the funds from the contract - sometimes, they need to be deduced for a hundred possible reasons - you can come up with some cases, listed below.
-Consider several cases for the possible use of the My Finances section.
+
+# Withdraw funds from trading contract
 For example, a trade contract (or one of several contracts) contains the funds that need to be withdrawn.
-Select the necessary donor trade contract for the symbol, from the list of symbols that are registered on the contract account (the SELECT SYMBOL list from the My Finances section)
+Select the necessary trade contract for the symbol, from the list of symbols that are registered on the contract account (the SELECT SYMBOL list from the My Finances section)
 In the ETHEREUM FINANCE field, enter the amount required to withdraw from the sales contract.
 Click the WITHDRAW button - the funds from the trading contract will be transferred to the wallet's address (under which access to the wallet was made).
 Funds transferred!
 Pay special attention to the fact that the withdrawal of funds is carried out by an operation in the blockchain - which requires some small fees for gas.
-Counter-situation - to continue trading on a trading contract, you must enroll funds in Ethereum.
+
+# Charge funds into trading contract 
+To continue trading, you must enroll funds into trading contract in Ethereum.
 Select the necessary trade contract - the recipient by the symbol, from the list of symbols drawn on the contract account (the SELECT SYMBOL list from the My Finances section)
 In the ETHEREUM FINANCE field, enter the amount required to charge the sales contract.
 Press the DEPOSIT button - the funds from the wallet's address will be transferred to the contract.
 Funds transferred!
-Consider a similar situation - you need to withdraw tokens or transfer them to the buyer who paid cash - you must agree, you can not refuse this situation (remembering that the Ethereum network exists for a short time, it is much easier for many to bring a bag of money and ask to sell ERC20 tokens).
-1. Select the necessary trade contract - the recipient by the symbol, from the list of symbols drawn on the contract account (the SELECT SYMBOL list from the My Finances section)
+
+# Withdraw tokens from trading contract
+Consider a similar situation - you need to withdraw tokens or transfer them to the buyer who paid cash - you must agree, you can not refuse this situation (remembering that the Ethereum network exists for a short time, it is much easier for many to bring a bag of money to you and ask to sell ERC20 tokens for cash).
+1. Select the necessary trade contract - the donor by the symbol, from the list of symbols drawn on the contract account (the SELECT SYMBOL list from the My Finances section)
 2. In the TOKEN BALANCE field, enter the amount of tokens required for withdrawal from the sales contract.
-3. In the RECEIVER ADDRESS field, enter the address of the recipient, required for withdrawal from the sales contract.
-4. Press the DEPOSIT button - the tokens from the trading contract will be transferred to the wallet (under which access to the wallet was made).
-5. Funds transferred!
+3. In the RECEIVER ADDRESS field, enter the address of the recipient, required for transfer tokens.
+4. Press the DEPOSIT button - the tokens from the trading contract will be transferred to the buyer's wallet.
+5. Tokens transferred!
