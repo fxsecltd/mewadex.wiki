@@ -73,6 +73,13 @@ In the ETHEREUM FINANCE field, enter the amount required to charge the sales con
 Press the DEPOSIT button - the funds from the wallet's address will be transferred to the contract.
 Funds transferred!
 
+# Charge trading contract with X888 tokens
+To supply trading of a trading contract, you must charge it with X888 tokens (do not forget - while it has tokens, it can continue trading, else it can not continue trading and will raise exception).
+Select the necessary trade contract - the recipient by the symbol, from the list of symbols drawn on the contract account (the SELECT SYMBOL list from the My Finances section)
+In the ENTER X888 AMOUNT field, enter the amount of tokens, required to charge trading contract.
+Press the CHARGE CONTRACT button - now tokens will be transfered to trading contract from your wallet (under which access to the wallet was made).
+Tokens transferred!
+
 # Withdraw tokens from trading contract
 Consider a similar situation - you need to withdraw tokens or transfer them to the buyer who paid cash - you must agree, you can not refuse this situation (remembering that the Ethereum network exists for a short time, it is much easier for many to bring a bag of money to you and ask to sell ERC20 tokens for cash).
 1. Select the necessary trade contract - the donor by the symbol, from the list of symbols drawn on the contract account (the SELECT SYMBOL list from the My Finances section)
